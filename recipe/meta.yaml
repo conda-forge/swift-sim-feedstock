@@ -1,5 +1,5 @@
 {% set name = "swift-sim" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/jhavl/swift/archive/v{{ version }}.tar.gz
-  sha256: a9f6e22dfed3e7a2d781a1010734064078a77f8e19b62180ab3dfdd7d7623578
+  sha256: e06ebf4f97568f47c91544fe90e555d5cf193d5a4c4c9482ce81ec3f9764fe97
 
 build:
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
